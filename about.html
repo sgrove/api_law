@@ -12,6 +12,14 @@
     <!-- Stylesheets -->
     <link rel="stylesheet" href="scss/vendor/normalize.css">
     <link rel="stylesheet" href="main.css">
+      <style>
+      .lang-switcher { display: flex; align-items: center; margin-left: 20px; }
+      .lang-btn { color: #c5a44e; cursor: pointer; padding: 2px 6px; font-size: 14px; font-family: 'Raleway', sans-serif; transition: all 0.3s; }
+      .lang-btn:hover { color: #fff; }
+      .lang-btn.active { color: #fff; font-weight: bold; }
+      .lang-sep { color: #666; margin: 0 2px; font-size: 14px; }
+      @media (max-width: 991px) { .lang-switcher { margin: 10px 0 0 0; } }
+    </style>
   </head>
   <body>
       <nav class="navbar navbar-expand-lg">
@@ -19,7 +27,7 @@
               <a href="/">
                   <!-- img src="./img/logo.png" alt="API Law Office" style="height: 70px; width: aut"/-->
                   <h3>API</h3>
-                  <h5>LAW OFFICE</h5>
+                  <h5 data-i18n="brand_subtitle">LAW OFFICE</h5>
               </a>
           </div>
           <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
@@ -29,16 +37,16 @@
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
               <ul class="navbar-nav">
                   <li class="nav-item ">
-                      <a class="nav-link" href="/">Home</a>
+                      <a class="nav-link" href="/" data-i18n="nav_home">Home</a>
                   </li>
                   <li class="nav-item active">
-                      <a class="nav-link" href="/about">About</a>
+                      <a class="nav-link" href="/about" data-i18n="nav_about">About</a>
                   </li>
                   <li class="nav-item">
-                      <a class="nav-link" href="/services">Services</a>
+                      <a class="nav-link" href="/services" data-i18n="nav_services">Services</a>
                   </li>
                   <li class="nav-item">
-                      <a class="nav-link" href="/contact">Contact</a>
+                      <a class="nav-link" href="/contact" data-i18n="nav_contact">Contact</a>
                   </li>
               </ul>
           </div>
@@ -46,23 +54,16 @@
     <section class="page-title">
       <div class="title-wrapper">
         <div class="section-title">
-          <h1 class="section-title__back-text white">About Us</h1>
-          <h2 class="section-title__front-text">- Who we are -</h2>
+          <h1 class="section-title__back-text white" data-i18n="about_back_text">About Us</h1>
+          <h2 class="section-title__front-text" data-i18n="about_front_text">- Who we are -</h2>
         </div>
       </div>
     </section>
     <section class="content-block">
       <div class="content-block__wrapper">
-        <h3 class="content-block__title">
-          API Law Office, and its name
-        </h3>
+        <h3 class="content-block__title" data-i18n="about_firm_title">API Law Office, and its name</h3>
         <hr class="content-block__hr"/>
-        <p class="content-block__text">
-          Founded in San Francisco, API Law Office specializes in U.S. immigration law and serves companies
-          and entrepreneurs to acquire appropriate visa and/or green card in order to establish their businesses
-          in the U.S. API Law Office also serves individuals to acquire family-based green card as well as U.S.
-          citizenship.
-        </p>
+        <p class="content-block__text" data-i18n="about_firm_p1">Founded in San Francisco, API Law Office specializes in U.S. immigration law and serves companies and entrepreneurs to acquire appropriate visa and/or green card in order to establish their businesses in the U.S. API Law Office also serves individuals to acquire family-based green card as well as U.S. citizenship.</p>
         <p>
           The firm name “API” represents the founder’s two passions. First, API is an abbreviation of “All Peoples’
           Immigration.” We hope to serve everyone across countries and cultures who strives for their career and
@@ -75,24 +76,16 @@
     </section>
     <section class="content-block content-block--dark">
       <div class="content-block__wrapper">
-        <h3 class="content-block__title">
-          Our Values
-        </h3>
+        <h3 class="content-block__title" data-i18n="about_values_title">Our Values</h3>
         <hr class="content-block__hr"/>
         <p class="content-block__text">
-          <strong>Efficiency: </strong>We value our clients’ time and would rather have them spend more time on their business or family
-          than to have them worry about the complex immigration process. Therefore, we strive to make the process as
-          efficient and easy as possible for our clients
+          <strong data-i18n="about_values_efficiency_label">Efficiency: </strong><span data-i18n="about_values_efficiency">We value our clients' time and would rather have them spend more time on their business or family than to have them worry about the complex immigration process. Therefore, we strive to make the process as efficient and easy as possible for our clients</span>
         </p>
         <p>
-          <strong>Relationship: </strong>We believe a truly successful case comes from an open and trusting relationship between the client
-          and attorney. We face our clients with transparency, honesty, and care, with the hope to truly understand the
-          client’s goals and build an application strategy that will be the most beneficial to the client. We strongly
-          encourage our clients to ask any questions and make any suggestions or criticisms so that we can build a
-          strong relationship.
+          <strong data-i18n="about_values_relationship_label">Relationship: </strong><span data-i18n="about_values_relationship">We believe a truly successful case comes from an open and trusting relationship between the client and attorney. We face our clients with transparency, honesty, and care, with the hope to truly understand the client's goals and build an application strategy that will be the most beneficial to the client. We strongly encourage our clients to ask any questions and make any suggestions or criticisms so that we can build a strong relationship.</span>
         </p>
         <p>
-          <strong>Education: </strong>We want to be a resource to everyone who struggles with the complex U.S. immigration system. We offer
+          <strong data-i18n="about_values_education_label">Education: </strong><span data-i18n="about_values_education">We want to be a resource to everyone who struggles with the complex U.S. immigration system. We offer our first consultation for free with the hope that people can be better informed and make better decisions. We also offer seminars and meetup sessions so that more people can have the opportunity to learn about U.S. immigration system.</span> We offer
           our first consultation for free with the hope that people can be better informed and make better decisions. We also
           offer seminars and meetup sessions so that more people can have the opportunity to learn about U.S. immigration system.
         </p>
@@ -100,32 +93,16 @@
     </section>
     <section class="content-block content-block--profile-pic">
       <div class="content-block__wrapper content-block--profile-pic__wrapper">
-        <h3 class="content-block__title">The Founder</h3>
+        <h3 class="content-block__title" data-i18n="about_founder_title">The Founder</h3>
         <hr class="content-block__hr"/>
-        <p class="content-block__text">
-          Born in Shanghai, China, Yan emigrated to Japan when she was 8 years old. After graduating high school in Hiroshima, Japan, Yan
-          came to the U.S. as an international student. Her own immigration experience coupled with her witnessing foreigners’ struggle
-          with immigration status in the U.S. drove her to become an immigration attorney. After graduating from University of California,
-          Los Angeles (UCLA), Yan took advantage of the Optional Practical Training (OPT) system to gain practical experience at an immigration
-          law firm as a legal assistant. After OPT, Yan entered Santa Clara University, School of Law where she worked on various immigration
-          cases with the law school’s affiliated immigration clinic as well as non profit organizations. She also represented a client on an
-          asylum case before the United States Court of Appeals for the Ninth Circuit and successfully negotiated for prosecutorial discretion
-          with the U.S. Immigration and Customs Enforcement.
-        </p>
-        <p>
-          After graduating from law school and acquiring her attorney license in 2013, Yan began her career as an immigration attorney with a
-          law firm exclusively specializes in U.S. immigration law. As the managing attorney at the law firm’s Silicon Valley branch office,
-          Yan had the opportunity to work with a number of companies and entrepreneurs who were starting their new businesses in the U.S. Getting
-          visas for new companies can be very challenging, but Yan found the joy and passion in serving these clients who strive for success with
-          their own passion and mission. In January 2018, Yan founded API Law Office with her passion in providing immigration services with high
-          quality, high efficiency, and high value.
-        </p>
+        <p class="content-block__text" data-i18n="about_founder_p1">Born in Shanghai, China, Yan emigrated to Japan when she was 8 years old. After graduating high school in Hiroshima, Japan, Yan came to the U.S. as an international student. Her own immigration experience coupled with her witnessing foreigners' struggle with immigration status in the U.S. drove her to become an immigration attorney. After graduating from University of California, Los Angeles (UCLA), Yan took advantage of the Optional Practical Training (OPT) system to gain practical experience at an immigration law firm as a legal assistant. After OPT, Yan entered Santa Clara University, School of Law where she worked on various immigration cases with the law school's affiliated immigration clinic as well as non profit organizations. She also represented a client on an asylum case before the United States Court of Appeals for the Ninth Circuit and successfully negotiated for prosecutorial discretion with the U.S. Immigration and Customs Enforcement.</p>
+        <p data-i18n="about_founder_p2">After graduating from law school and acquiring her attorney license in 2013, Yan began her career as an immigration attorney with a law firm exclusively specializes in U.S. immigration law. As the managing attorney at the law firm's Silicon Valley branch office, Yan had the opportunity to work with a number of companies and entrepreneurs who were starting their new businesses in the U.S. Getting visas for new companies can be very challenging, but Yan found the joy and passion in serving these clients who strive for success with their own passion and mission. In January 2018, Yan founded API Law Office with her passion in providing immigration services with high quality, high efficiency, and high value.</p>
       </div>
       <div class="content-block--profile-pic__profile">
         <img src="img/profile-pic.jpg" alt=""/>
-        <h3>Yan Li, Esq</h3>
-        <p><strong>License:</strong> California</p>
-        <p><strong>Languages:</strong> Japanese, Chinese, English</p>
+        <h3 data-i18n="about_founder_name">Yan Li, Esq</h3>
+        <p><strong data-i18n="about_founder_license_label">License:</strong> <span data-i18n="about_founder_license">California</span></p>
+        <p><strong data-i18n="about_founder_languages_label">Languages:</strong> <span data-i18n="about_founder_languages">Japanese, Chinese, English</span></p>
       </div>
     </section>
     <footer>
@@ -134,29 +111,23 @@
           <div>
             <a href="/" class="gold">
               <h3>API</h3>
-              <h5>LAW OFFICE</h5>
+              <h5 data-i18n="brand_subtitle">LAW OFFICE</h5>
             </a>
           </div>
           <div>
-            <h5 class="gold">
-              Email
-            </h5>
+            <h5 class="gold" data-i18n="footer_email_label">Email</h5>
             <p class="gray">
               info@apilaw.com
             </p>
           </div>
           <div>
-            <h5 class="gold">
-              Phone
-            </h5>
+            <h5 class="gold" data-i18n="footer_phone_label">Phone</h5>
             <p class="gray">
               415-855-3055
             </p>
           </div>
           <div>
-            <h5 class="gold">
-              Location
-            </h5>
+            <h5 class="gold" data-i18n="footer_location_label">Location</h5>
             <p class="gray">
               201 Spear Street, Suite 1100 <br>
               San Francisco, CA, 94105
@@ -165,7 +136,7 @@
         </div>
         <div class="footer__copyright">
             <p class="gold">
-                ​2018 API Law Office All Rights Reserved
+                ​<span data-i18n="footer_copyright">2018 API Law Office All Rights Reserved</span>
             </p>
         </div>
       </div>
@@ -173,5 +144,6 @@
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+      <script src="/i18n.js"></script>
   </body>
 </html>

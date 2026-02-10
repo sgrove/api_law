@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Translation Review Viewer</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; padding: 20px; background: #f5f5f5; color: #333; }
+    h1 { margin-bottom: 10px; }
+    .summary { margin-bottom: 20px; color: #666; }
+    .filters { margin-bottom: 15px; display: flex; gap: 10px; align-items: center; }
+    .filters label { cursor: pointer; padding: 6px 14px; border-radius: 4px; border: 1px solid #ccc; font-size: 14px; }
+    .filters input:checked + span { font-weight: bold; }
+    .filters .high { background: #ffe0e0; border-color: #e88; }
+    .filters .medium { background: #fff3cd; border-color: #dda; }
+    .filters .low { background: #d4edda; border-color: #8b8; }
+    table { width: 100%; border-collapse: collapse; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    th { background: #2c3e50; color: white; padding: 10px 8px; text-align: left; font-size: 13px; position: sticky; top: 0; cursor: pointer; }
+    th:hover { background: #34495e; }
+    td { padding: 8px; border-bottom: 1px solid #eee; font-size: 13px; vertical-align: top; max-width: 250px; word-wrap: break-word; }
+    tr.high { background: #fff0f0; }
+    tr.medium { background: #fffde6; }
+    tr.low { background: #f0fff0; }
+    .concern-badge { display: inline-block; padding: 2px 8px; border-radius: 3px; font-size: 12px; font-weight: bold; text-transform: uppercase; }
+    .concern-badge.high { background: #e74c3c; color: white; }
+    .concern-badge.medium { background: #f39c12; color: white; }
+    .concern-badge.low { background: #27ae60; color: white; }
+    .suggestion { color: #2980b9; font-style: italic; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <h1>Translation Quality Review</h1>
+  <div class="summary" id="summary"></div>
+  <div class="filters">
+    <strong>Filter:</strong>
+    <label class="high"><input type="checkbox" checked onchange="filterRows()" value="high"><span> High</span></label>
+    <label class="medium"><input type="checkbox" checked onchange="filterRows()" value="medium"><span> Medium</span></label>
+    <label class="low"><input type="checkbox" checked onchange="filterRows()" value="low"><span> Low</span></label>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th><th>English</th><th>Japanese</th><th>Chinese</th>
+        <th>JA Concern</th><th>JA Comment</th><th>JA Suggestion</th>
+        <th>ZH Concern</th><th>ZH Comment</th><th>ZH Suggestion</th>
+      </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+  </table>
+
+  <script>
+    var reviews = [];
+    fetch('translation-review.json')
+      .then(r => r.json())
+      .then(data => { reviews = data.reviews; render(); })
+      .catch(() => { document.getElementById('summary').textContent = 'Could not load translation-review.json. Run verify-translations.js first.'; });
+
+    function render() {
+      var ja = {high:0,medium:0,low:0}, zh = {high:0,medium:0,low:0};
+      reviews.forEach(r => { ja[r.ja_concern]++; zh[r.zh_concern]++; });
+      document.getElementById('summary').innerHTML =
+        `<strong>${reviews.length} phrases reviewed.</strong> ` +
+        `JA: <span style="color:#e74c3c">${ja.high} high</span>, <span style="color:#f39c12">${ja.medium} medium</span>, <span style="color:#27ae60">${ja.low} low</span> | ` +
+        `ZH: <span style="color:#e74c3c">${zh.high} high</span>, <span style="color:#f39c12">${zh.medium} medium</span>, <span style="color:#27ae60">${zh.low} low</span>`;
+      var tbody = document.getElementById('tbody');
+      tbody.innerHTML = reviews.map(r => {
+        var maxConcern = ['high','medium','low'].find(c => r.ja_concern === c || r.zh_concern === c) || 'low';
+        return `<tr class="${maxConcern}" data-ja="${r.ja_concern}" data-zh="${r.zh_concern}">
+          <td><code>${r.id}</code></td><td>${esc(r.en)}</td><td>${esc(r.ja)}</td><td>${esc(r.zh)}</td>
+          <td><span class="concern-badge ${r.ja_concern}">${r.ja_concern}</span></td><td>${esc(r.ja_comment)}</td><td class="suggestion">${r.ja_suggestion ? esc(r.ja_suggestion) : '—'}</td>
+          <td><span class="concern-badge ${r.zh_concern}">${r.zh_concern}</span></td><td>${esc(r.zh_comment)}</td><td class="suggestion">${r.zh_suggestion ? esc(r.zh_suggestion) : '—'}</td>
+        </tr>`;
+      }).join('');
+    }
+
+    function esc(s) { if (!s) return ''; var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+    function filterRows() {
+      var checked = Array.from(document.querySelectorAll('.filters input:checked')).map(i => i.value);
+      document.querySelectorAll('#tbody tr').forEach(tr => {
+        var ja = tr.dataset.ja, zh = tr.dataset.zh;
+        tr.classList.toggle('hidden', !checked.includes(ja) && !checked.includes(zh));
+      });
+    }
+  </script>
+</body>
+</html>

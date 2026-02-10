@@ -12,6 +12,14 @@
     <!-- Stylesheets -->
     <link rel="stylesheet" href="scss/vendor/normalize.css">
     <link rel="stylesheet" href="main.css">
+      <style>
+      .lang-switcher { display: flex; align-items: center; margin-left: 20px; }
+      .lang-btn { color: #c5a44e; cursor: pointer; padding: 2px 6px; font-size: 14px; font-family: 'Raleway', sans-serif; transition: all 0.3s; }
+      .lang-btn:hover { color: #fff; }
+      .lang-btn.active { color: #fff; font-weight: bold; }
+      .lang-sep { color: #666; margin: 0 2px; font-size: 14px; }
+      @media (max-width: 991px) { .lang-switcher { margin: 10px 0 0 0; } }
+    </style>
   </head>
   <body>
       <nav class="navbar navbar-expand-lg">
@@ -19,7 +27,7 @@
               <a href="/">
                   <!-- img src="./img/logo.png" alt="API Law Office" style="height: 70px; width: aut"/-->
                   <h3>API</h3>
-                  <h5>LAW OFFICE</h5>
+                  <h5 data-i18n="brand_subtitle">LAW OFFICE</h5>
               </a>
           </div>
           <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
@@ -29,16 +37,16 @@
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
               <ul class="navbar-nav">
                   <li class="nav-item ">
-                      <a class="nav-link" href="/">Home</a>
+                      <a class="nav-link" href="/" data-i18n="nav_home">Home</a>
                   </li>
                   <li class="nav-item">
-                      <a class="nav-link" href="/about">About</a>
+                      <a class="nav-link" href="/about" data-i18n="nav_about">About</a>
                   </li>
                   <li class="nav-item active">
-                      <a class="nav-link" href="/services">Services</a>
+                      <a class="nav-link" href="/services" data-i18n="nav_services">Services</a>
                   </li>
                   <li class="nav-item">
-                      <a class="nav-link" href="/contact">Contact</a>
+                      <a class="nav-link" href="/contact" data-i18n="nav_contact">Contact</a>
                   </li>
               </ul>
           </div>
@@ -46,36 +54,24 @@
     <section class="page-title">
       <div class="title-wrapper">
         <div class="section-title">
-          <h1 class="section-title__back-text white">Services</h1>
-          <h2 class="section-title__front-text">- What we do -</h2>
+          <h1 class="section-title__back-text white" data-i18n="services_back_text">Services</h1>
+          <h2 class="section-title__front-text" data-i18n="services_front_text">- What we do -</h2>
         </div>
       </div>
     </section>
     <section class="content-block">
       <div class="content-block__wrapper">
-        <h3 class="content-block__title">
-          Understand Your Options
-        </h3>
+        <h3 class="content-block__title" data-i18n="services_understand_title">Understand Your Options</h3>
         <hr class="content-block__hr"/>
-        <p class="content-block__text gold">
-          <strong>
-            There are more than 20 different visa categories as well as green card categories. Each category has its own
-            requirements, benefits and restrictions. We will help you find the one that is most suitable to your situation,
-            and guide you through the application process.
-          </strong>
-        </p>
-        <p>
-          Our services include the followings:
-        </p>
+        <p class="content-block__text gold"><strong data-i18n="services_understand_intro">There are more than 20 different visa categories as well as green card categories. Each category has its own requirements, benefits and restrictions. We will help you find the one that is most suitable to your situation, and guide you through the application process.</strong></p>
+        <p data-i18n="services_include_label">Our services include the followings:</p>
         <ul class="content-block__list">
-          <li>Providing consultation on your options and building application strategies.</li>
-          <li>Gathering and drafting necessary application forms and supporting documents.</li>
-          <li>Submitting your application to the government and be the point of contact for your case.</li>
-          <li>Keeping track of your case progress and communicating with the government to facilitate
-              the adjudication of your case.
-          </li>
-          <li>Providing consultation before your interview with the government, if an interview is required.</li>
-          <li>Answering any questions or concerns you may have throughout the application process.</li>
+          <li data-i18n="services_list_1">Providing consultation on your options and building application strategies.</li>
+          <li data-i18n="services_list_2">Gathering and drafting necessary application forms and supporting documents.</li>
+          <li data-i18n="services_list_3">Submitting your application to the government and be the point of contact for your case.</li>
+          <li data-i18n="services_list_4">Keeping track of your case progress and communicating with the government to facilitate the adjudication of your case.</li>
+          <li data-i18n="services_list_5">Providing consultation before your interview with the government, if an interview is required.</li>
+          <li data-i18n="services_list_6">Answering any questions or concerns you may have throughout the application process.</li>
         </ul>
       </div>
     </section>
@@ -83,43 +79,43 @@
         <div class="services-grid">
             <div class="services-grid__item">
                 <i class="far fa-money-bill-alt fa-2x"></i>
-                <h4 class="h4--uppercase">E1/E2 Visas</h4>
-                <p>Companies that conduct international trade business or make investments in the U.S.</p>
+                <h4 class="h4--uppercase" data-i18n="svc_e1e2_title">E1/E2 Visas</h4>
+                <p data-i18n="svc_e1e2_desc">Companies that conduct international trade business or make investments in the U.S.</p>
             </div>
             <div class="services-grid__item">
                 <i class="fa fa-graduation-cap fa-2x"></i>
-                <h4 class="h4--uppercase">H1B VISAS</h4>
-                <p>Possession of a bachelor or higher degree, or equivalent work experience.</p>
+                <h4 class="h4--uppercase" data-i18n="svc_h1b_title">H1B VISAS</h4>
+                <p data-i18n="svc_h1b_desc">Possession of a bachelor or higher degree, or equivalent work experience.</p>
             </div>
             <div class="services-grid__item">
                 <i class="fas fa-chart-line fa-2x"></i>
-                <h4 class="h4--uppercase">J1 VISAS</h4>
-                <p>Short term internship or training for those having a foreign degree or work experience.</p>
+                <h4 class="h4--uppercase" data-i18n="svc_j1_title">J1 VISAS</h4>
+                <p data-i18n="svc_j1_desc">Short term internship or training for those having a foreign degree or work experience.</p>
             </div>
             <div class="services-grid__item">
                 <i class="fa fa-building fa-2x"></i>
-                <h4 class="h4--uppercase">L1 VISAS</h4>
-                <p>Transfer of an employee who has worked for at least one year at a foreign group company.</p>
+                <h4 class="h4--uppercase" data-i18n="svc_l1_title">L1 VISAS</h4>
+                <p data-i18n="svc_l1_desc">Transfer of an employee who has worked for at least one year at a foreign group company.</p>
             </div>
             <div class="services-grid__item">
                 <i class="fa fa-trophy fa-2x"></i>
-                <h4 class="h4--uppercase">O1 VISAS</h4>
-                <p>Possession of extraordinary abilities in the sciences, arts, education, business, or athletics.</p>
+                <h4 class="h4--uppercase" data-i18n="svc_o1_title">O1 VISAS</h4>
+                <p data-i18n="svc_o1_desc">Possession of extraordinary abilities in the sciences, arts, education, business, or athletics.</p>
             </div>
             <div class="services-grid__item">
                 <i class="far fa-handshake fa-2x"></i>
-                <h4 class="h4--uppercase">EMPLOYMENT-BASED GREEN CARD</h4>
-                <p>Applications through company sponsorship or self-sponsorship.</p>
+                <h4 class="h4--uppercase" data-i18n="svc_eb_gc_title">EMPLOYMENT-BASED GREEN CARD</h4>
+                <p data-i18n="svc_eb_gc_desc">Applications through company sponsorship or self-sponsorship.</p>
             </div>
             <div class="services-grid__item">
                 <i class="fa fa-users fa-2x"></i>
-                <h4 class="h4--uppercase">FAMILY-BASED GREEN CARD</h4>
-                <p>Having a U.S. citizen or green card holder spouse, parent, child, or sibling.</p>
+                <h4 class="h4--uppercase" data-i18n="svc_fb_gc_title">FAMILY-BASED GREEN CARD</h4>
+                <p data-i18n="svc_fb_gc_desc">Having a U.S. citizen or green card holder spouse, parent, child, or sibling.</p>
             </div>
             <div class="services-grid__item">
                 <i class="fa fa-globe fa-2x"></i>
-                <h4 class="h4--uppercase">CITIZENSHIP</h4>
-                <p>The last stop on the immigration journey.</p>
+                <h4 class="h4--uppercase" data-i18n="svc_citizenship_title">CITIZENSHIP</h4>
+                <p data-i18n="svc_citizenship_desc">The last stop on the immigration journey.</p>
             </div>
         </div>
     </section>
@@ -129,7 +125,7 @@
          <div class="services-grid__item services-bg-grid__item">
          <div class="service-card-img "></div>
          <i class="far fa-money-bill-alt fa-2x"></i>
-         <h4 class="h4--uppercase">E1/E2 Visas</h4>
+         <h4 class="h4--uppercase" data-i18n="svc_e1e2_title">E1/E2 Visas</h4>
          <p>Founder or employee of a company that conducts international trade business or make Investments in the U.S.</p>
          <a href="/contact">
          <button class="btn">Contact Us Now</button>
@@ -138,7 +134,7 @@
          <div class="services-grid__item services-bg-grid__item">
          <div class="service-card-img "></div>
          <i class="fa fa-graduation-cap fa-2x"></i>
-         <h4 class="h4--uppercase">H1B VISAS</h4>
+         <h4 class="h4--uppercase" data-i18n="svc_h1b_title">H1B VISAS</h4>
          <p>Possession of a bachelor or higher degree, or equivalent work experience, and the offered U.S. position is a specialty occupation that requires such degrees.</p>
          <a href="/contact">
          <button class="btn">Contact Us Now</button>
@@ -147,7 +143,7 @@
          <div class="services-grid__item services-bg-grid__item">
          <div class="service-card-img "></div>
          <i class="fas fa-chart-line fa-2x"></i>
-         <h4 class="h4--uppercase">J1 VISAS</h4>
+         <h4 class="h4--uppercase" data-i18n="svc_j1_title">J1 VISAS</h4>
          <p>Short term (max. 18 months) internship or training for those having a foreign degree or work experience.</p>
          <a href="/contact">
          <button class="btn">Contact Us Now</button>
@@ -156,8 +152,8 @@
          <div class="services-grid__item services-bg-grid__item">
          <div class="service-card-img "></div>
          <i class="fa fa-building fa-2x"></i>
-         <h4 class="h4--uppercase">L1 VISAS</h4>
-         <p>Transfer of an employee who has worked for at least one year at a foreign group company.</p>
+         <h4 class="h4--uppercase" data-i18n="svc_l1_title">L1 VISAS</h4>
+         <p data-i18n="svc_l1_desc">Transfer of an employee who has worked for at least one year at a foreign group company.</p>
          <a href="/contact">
          <button class="btn">Contact Us Now</button>
          </a>
@@ -165,8 +161,8 @@
          <div class="services-grid__item services-bg-grid__item">
          <div class="service-card-img "></div>
          <i class="fa fa-trophy fa-2x"></i>
-         <h4 class="h4--uppercase">O1 VISAS</h4>
-         <p>Possession of extraordinary abilities in the sciences, arts, education, business, or athletics.</p>
+         <h4 class="h4--uppercase" data-i18n="svc_o1_title">O1 VISAS</h4>
+         <p data-i18n="svc_o1_desc">Possession of extraordinary abilities in the sciences, arts, education, business, or athletics.</p>
          <a href="/contact">
          <button class="btn">Contact Us Now</button>
          </a>
@@ -174,7 +170,7 @@
          <div class="services-grid__item services-bg-grid__item">
          <div class="service-card-img "></div>
          <i class="far fa-handshake fa-2x"></i>
-         <h4 class="h4--uppercase">EMPLOYMENT-BASED GREEN CARD</h4>
+         <h4 class="h4--uppercase" data-i18n="svc_eb_gc_title">EMPLOYMENT-BASED GREEN CARD</h4>
          <p>Various application categories through company sponsorship or self-sponsorship.</p>
          <a href="/contact">
          <button class="btn">Contact Us Now</button>
@@ -183,14 +179,14 @@
          <div class="services-grid__item services-bg-grid__item">
          <div class="service-card-img "></div>
          <i class="fa fa-users fa-2x"></i>
-         <h4 class="h4--uppercase">FAMILY-BASED GREEN CARD</h4>
-         <p>Having a U.S. citizen or green card holder spouse, parent, child, or sibling.</p>
+         <h4 class="h4--uppercase" data-i18n="svc_fb_gc_title">FAMILY-BASED GREEN CARD</h4>
+         <p data-i18n="svc_fb_gc_desc">Having a U.S. citizen or green card holder spouse, parent, child, or sibling.</p>
          </div>
          <div class="services-grid__item services-bg-grid__item">
          <div class="service-card-img "></div>
          <i class="fa fa-globe fa-2x"></i>
-         <h4 class="h4--uppercase">CITIZENSHIP</h4>
-         <p>The last stop on the immigration journey.</p>
+         <h4 class="h4--uppercase" data-i18n="svc_citizenship_title">CITIZENSHIP</h4>
+         <p data-i18n="svc_citizenship_desc">The last stop on the immigration journey.</p>
          <a href="/contact">
          <button class="btn">Contact Us Now</button>
          </a>
@@ -203,29 +199,23 @@
           <div>
             <a href="/" class="gold">
               <h3>API</h3>
-              <h5>LAW OFFICE</h5>
+              <h5 data-i18n="brand_subtitle">LAW OFFICE</h5>
             </a>
           </div>
           <div>
-            <h5 class="gold">
-              Email
-            </h5>
+            <h5 class="gold" data-i18n="footer_email_label">Email</h5>
             <p class="gray">
               info@apilaw.com
             </p>
           </div>
           <div>
-            <h5 class="gold">
-              Phone
-            </h5>
+            <h5 class="gold" data-i18n="footer_phone_label">Phone</h5>
             <p class="gray">
               415-855-3055
             </p>
           </div>
           <div>
-            <h5 class="gold">
-              Location
-            </h5>
+            <h5 class="gold" data-i18n="footer_location_label">Location</h5>
             <p class="gray">
               201 Spear Street, Suite 1100 <br>
               San Francisco, CA, 94105
@@ -234,7 +224,7 @@
         </div>
         <div class="footer__copyright">
             <p class="gold">
-                ​2018 API Law Office All Rights Reserved
+                ​<span data-i18n="footer_copyright">2018 API Law Office All Rights Reserved</span>
             </p>
         </div>
       </div>
@@ -242,5 +232,6 @@
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+      <script src="/i18n.js"></script>
   </body>
 </html>
