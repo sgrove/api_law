@@ -421,8 +421,8 @@
       "source_file": "about.html",
       "context": "Founder name",
       "en": "Yan Li, Esq",
-      "ja": "李 燕（リ・エン）弁護士",
-      "zh": "李燕 律师"
+      "ja": "李彦（リ・イエン）弁護士",
+      "zh": "李彦律师"
     },
     {
       "id": "about_founder_license_label",
@@ -575,6 +575,14 @@
       "en": "Answering any questions or concerns you may have throughout the application process.",
       "ja": "申請プロセス全体を通じたご質問やご不安への対応",
       "zh": "解答您在整个申请过程中的任何疑问和顾虑。"
+    },
+    {
+      "id": "about_education_extra",
+      "source_file": "about.html",
+      "context": "Duplicate education text to be removed - kept for translation coverage",
+      "en": "We offer our first consultation for free with the hope that people can be better informed and make better decisions. We also offer seminars and meetup sessions so that more people can have the opportunity to learn about U.S. immigration system.",
+      "ja": "より多くの方が正確な情報を得て、より良い判断ができるよう、初回相談は無料で提供しています。また、セミナーや交流会を開催し、より多くの方がアメリカの移民制度について学ぶ機会を提供しています。",
+      "zh": "我们提供免费初次咨询，希望人们能够获得更充分的信息，做出更好的决定。我们还举办研讨会和交流活动，让更多人有机会了解美国移民制度。"
     }
   ]
 }
