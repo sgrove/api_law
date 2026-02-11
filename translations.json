@@ -69,7 +69,7 @@
       "source_file": "all",
       "context": "Footer copyright",
       "en": "2018 API Law Office All Rights Reserved",
-      "ja": "2018 API法律事務所 All Rights Reserved",
+      "ja": "2018 API法律事務所 無断複写・転載を禁じます",
       "zh": "2018 API律师事务所 版权所有"
     },
     {
@@ -118,7 +118,7 @@
       "context": "Service card heading",
       "en": "Citizenship",
       "ja": "市民権",
-      "zh": "公民身份"
+      "zh": "入籍归化"
     },
     {
       "id": "learn_more",
@@ -229,7 +229,7 @@
       "source_file": "index.html",
       "context": "Visa type description",
       "en": "Short term internship or training for those having a foreign degree or work experience.",
-      "ja": "海外の学位や職務経験を持つ方のための短期インターンシップまたは研修プログラム。",
+      "ja": "外国の学位や職務経験を持つ方のための短期インターンシップまたはトレーニングプログラム。",
       "zh": "适用于拥有海外学位或工作经验的人士的短期实习或培训。"
     },
     {
@@ -269,7 +269,7 @@
       "source_file": "index.html",
       "context": "Visa type heading",
       "en": "EMPLOYMENT-BASED GREEN CARD",
-      "ja": "雇用ベースのグリーンカード",
+      "ja": "就労グリーンカード",
       "zh": "职业移民绿卡"
     },
     {
@@ -277,7 +277,7 @@
       "source_file": "index.html",
       "context": "Visa type description",
       "en": "Applications through company sponsorship or self-sponsorship.",
-      "ja": "企業スポンサーまたは自己スポンサーによる申請。",
+      "ja": "企業スポンサーまたは自己申請（セルフスポンサー）による申請。",
       "zh": "通过雇主担保或自我担保进行申请。"
     },
     {
@@ -285,7 +285,7 @@
       "source_file": "index.html",
       "context": "Visa type heading",
       "en": "FAMILY-BASED GREEN CARD",
-      "ja": "家族ベースのグリーンカード",
+      "ja": "家族ベースのグリーンカード（親族グリーンカード）",
       "zh": "亲属移民绿卡"
     },
     {
@@ -326,7 +326,7 @@
       "context": "About the firm paragraph 1",
       "en": "Founded in San Francisco, API Law Office specializes in U.S. immigration law and serves companies and entrepreneurs to acquire appropriate visa and/or green card in order to establish their businesses in the U.S. API Law Office also serves individuals to acquire family-based green card as well as U.S. citizenship.",
       "ja": "サンフランシスコに設立されたAPI法律事務所は、米国移民法を専門としています。企業や起業家の皆様が米国でビジネスを展開するために必要なビザやグリーンカードの取得をサポートいたします。また、家族ベースのグリーンカードや米国市民権の取得についても個人のお客様をサポートしております。",
-      "zh": "API律师事务所成立于旧金山，专注于美国移民法领域。我们为企业和创业者提供签证及绿卡申请服务，帮助他们在美国顺利开展业务。同时，我们也为个人客户提供家庭类绿卡及美国公民身份的申请服务。"
+      "zh": "API律师事务所成立于旧金山，专注于美国移民法领域。我们为企业和创业者提供签证及绿卡申请服务，帮助他们在美国顺利开展业务。同时，我们也为个人客户提供亲属移民绿卡及美国公民身份的申请服务。"
     },
     {
       "id": "about_firm_p2",
@@ -365,8 +365,8 @@
       "source_file": "about.html",
       "context": "Value name label",
       "en": "Relationship: ",
-      "ja": "信頼関係：",
-      "zh": "信赖关系："
+      "ja": "関係性：",
+      "zh": "关系："
     },
     {
       "id": "about_values_relationship",
@@ -390,7 +390,7 @@
       "context": "Value description",
       "en": "We want to be a resource to everyone who struggles with the complex U.S. immigration system. We offer our first consultation for free with the hope that people can be better informed and make better decisions. We also offer seminars and meetup sessions so that more people can have the opportunity to learn about U.S. immigration system.",
       "ja": "複雑な米国移民制度に困っているすべての方々のお力になりたいと考えています。より良い情報に基づいた判断ができるよう、初回相談は無料で承っております。また、より多くの方に米国移民制度について学んでいただけるよう、セミナーや交流会も開催しております。",
-      "zh": "我们希望成为所有在复杂的美国移民体系中遇到困难的人士的可靠资源。我们提供免费的首次咨询，希望帮助大家获得更充分的信息，做出更好的决策。我们还定期举办讲座和交流活动，让更多人有机会了解美国移民制度。"
+      "zh": "我们希望成为所有在复杂的美国移民体系中遇到困难的人士的可靠资源。我们提供免费的首次咨询，希望帮助大家获得更充分的信息，做出更好的决策。我们还举办讲座和交流活动，让更多人有机会了解美国移民制度。"
     },
     {
       "id": "about_founder_title",
@@ -509,7 +509,7 @@
       "source_file": "services.html",
       "context": "Section heading",
       "en": "Understand Your Options",
-      "ja": "あなたの選択肢を理解する",
+      "ja": "選択肢を知る",
       "zh": "了解您的选择"
     },
     {
