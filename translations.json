@@ -1,0 +1,588 @@
+{
+  "phrases": [
+    {
+      "id": "nav_home",
+      "source_file": "all",
+      "context": "Navigation link",
+      "en": "Home",
+      "ja": "ホーム",
+      "zh": "首页"
+    },
+    {
+      "id": "nav_about",
+      "source_file": "all",
+      "context": "Navigation link",
+      "en": "About",
+      "ja": "事務所紹介",
+      "zh": "关于我们"
+    },
+    {
+      "id": "nav_services",
+      "source_file": "all",
+      "context": "Navigation link",
+      "en": "Services",
+      "ja": "業務内容",
+      "zh": "服务内容"
+    },
+    {
+      "id": "nav_contact",
+      "source_file": "all",
+      "context": "Navigation link",
+      "en": "Contact",
+      "ja": "お問い合わせ",
+      "zh": "联系我们"
+    },
+    {
+      "id": "brand_subtitle",
+      "source_file": "all",
+      "context": "Brand subtitle in navbar",
+      "en": "LAW OFFICE",
+      "ja": "法律事務所",
+      "zh": "律师事务所"
+    },
+    {
+      "id": "footer_email_label",
+      "source_file": "all",
+      "context": "Footer section label",
+      "en": "Email",
+      "ja": "メール",
+      "zh": "电子邮件"
+    },
+    {
+      "id": "footer_phone_label",
+      "source_file": "all",
+      "context": "Footer section label",
+      "en": "Phone",
+      "ja": "電話",
+      "zh": "电话"
+    },
+    {
+      "id": "footer_location_label",
+      "source_file": "all",
+      "context": "Footer section label",
+      "en": "Location",
+      "ja": "所在地",
+      "zh": "地址"
+    },
+    {
+      "id": "footer_copyright",
+      "source_file": "all",
+      "context": "Footer copyright",
+      "en": "2018 API Law Office All Rights Reserved",
+      "ja": "2018 API法律事務所 無断複写・転載を禁じます",
+      "zh": "2018 API律师事务所 版权所有"
+    },
+    {
+      "id": "hero_subtitle",
+      "source_file": "index.html",
+      "context": "Hero banner subtitle",
+      "en": "IMMIGRATION LEGAL SERVICES",
+      "ja": "移民法律サービス",
+      "zh": "移民法律服务"
+    },
+    {
+      "id": "hero_title",
+      "source_file": "index.html",
+      "context": "Hero banner main title",
+      "en": "API Law Office",
+      "ja": "API法律事務所",
+      "zh": "API律师事务所"
+    },
+    {
+      "id": "hero_tagline",
+      "source_file": "index.html",
+      "context": "Hero banner tagline",
+      "en": "Business and Family Immigration",
+      "ja": "ビジネス・家族移民",
+      "zh": "商业及家庭移民"
+    },
+    {
+      "id": "card_work_visa",
+      "source_file": "index.html",
+      "context": "Service card heading",
+      "en": "Work Visa",
+      "ja": "就労ビザ",
+      "zh": "工作签证"
+    },
+    {
+      "id": "card_green_card",
+      "source_file": "index.html",
+      "context": "Service card heading",
+      "en": "Green Card",
+      "ja": "グリーンカード",
+      "zh": "绿卡"
+    },
+    {
+      "id": "card_citizenship",
+      "source_file": "index.html",
+      "context": "Service card heading",
+      "en": "Citizenship",
+      "ja": "市民権",
+      "zh": "入籍归化"
+    },
+    {
+      "id": "learn_more",
+      "source_file": "index.html",
+      "context": "Link text",
+      "en": "Learn More >",
+      "ja": "詳しく見る >",
+      "zh": "了解更多 >"
+    },
+    {
+      "id": "about_back_text",
+      "source_file": "index.html",
+      "context": "Section background title",
+      "en": "About Us",
+      "ja": "事務所紹介",
+      "zh": "关于我们"
+    },
+    {
+      "id": "about_front_text",
+      "source_file": "index.html",
+      "context": "Section subtitle",
+      "en": "- Who we are -",
+      "ja": "- 私たちについて -",
+      "zh": "- 了解我们 -"
+    },
+    {
+      "id": "about_title",
+      "source_file": "index.html",
+      "context": "Content block title",
+      "en": "API Law Office",
+      "ja": "API法律事務所",
+      "zh": "API律师事务所"
+    },
+    {
+      "id": "about_text",
+      "source_file": "index.html",
+      "context": "About description paragraph",
+      "en": "Founded in San Francisco, California, API Law Office specializes in U.S. immigration law and serves companies and entrepreneurs to acquire appropriate visa and/or green card in order to establish their businesses in the U.S. API Law Office also serves individuals to acquire family-based green card as well as U.S. citizenship.",
+      "ja": "カリフォルニア州サンフランシスコに設立されたAPI法律事務所は、米国移民法を専門としています。企業や起業家の皆様が米国でビジネスを展開するために必要なビザやグリーンカードの取得をサポートいたします。また、家族ベースのグリーンカードや米国市民権の取得についても個人のお客様をサポートしております。",
+      "zh": "API律师事务所成立于加利福尼亚州旧金山，专注于美国移民法领域。我们为企业和创业者提供签证及绿卡申请服务，帮助他们在美国顺利开展业务。同时，我们也为个人客户提供家庭类绿卡及美国公民身份的申请服务。"
+    },
+    {
+      "id": "about_learn_more",
+      "source_file": "index.html",
+      "context": "Link text",
+      "en": "Learn More",
+      "ja": "詳しく見る",
+      "zh": "了解更多"
+    },
+    {
+      "id": "services_back_text",
+      "source_file": "index.html",
+      "context": "Section background title",
+      "en": "Services",
+      "ja": "業務内容",
+      "zh": "服务内容"
+    },
+    {
+      "id": "services_front_text",
+      "source_file": "index.html",
+      "context": "Section subtitle",
+      "en": "- What we do -",
+      "ja": "- 業務案内 -",
+      "zh": "- 我们的服务 -"
+    },
+    {
+      "id": "svc_e1e2_title",
+      "source_file": "index.html",
+      "context": "Visa type heading",
+      "en": "E1/E2 Visas",
+      "ja": "E1/E2ビザ",
+      "zh": "E1/E2签证"
+    },
+    {
+      "id": "svc_e1e2_desc",
+      "source_file": "index.html",
+      "context": "Visa type description",
+      "en": "Companies that conduct international trade business or make investments in the U.S.",
+      "ja": "国際貿易事業を行う企業、または米国で投資を行う企業向け。",
+      "zh": "适用于从事国际贸易或在美国进行投资的企业。"
+    },
+    {
+      "id": "svc_h1b_title",
+      "source_file": "index.html",
+      "context": "Visa type heading",
+      "en": "H1B VISAS",
+      "ja": "H1Bビザ",
+      "zh": "H1B签证"
+    },
+    {
+      "id": "svc_h1b_desc",
+      "source_file": "index.html",
+      "context": "Visa type description",
+      "en": "Possession of a bachelor or higher degree, or equivalent work experience.",
+      "ja": "学士号以上の学位、または同等の職務経験を有する方向け。",
+      "zh": "适用于拥有学士或更高学位，或同等工作经验的人士。"
+    },
+    {
+      "id": "svc_j1_title",
+      "source_file": "index.html",
+      "context": "Visa type heading",
+      "en": "J1 VISAS",
+      "ja": "J1ビザ",
+      "zh": "J1签证"
+    },
+    {
+      "id": "svc_j1_desc",
+      "source_file": "index.html",
+      "context": "Visa type description",
+      "en": "Short term internship or training for those having a foreign degree or work experience.",
+      "ja": "外国の学位や職務経験を持つ方のための短期インターンシップまたはトレーニングプログラム。",
+      "zh": "适用于拥有海外学位或工作经验的人士的短期实习或培训。"
+    },
+    {
+      "id": "svc_l1_title",
+      "source_file": "index.html",
+      "context": "Visa type heading",
+      "en": "L1 VISAS",
+      "ja": "L1ビザ",
+      "zh": "L1签证"
+    },
+    {
+      "id": "svc_l1_desc",
+      "source_file": "index.html",
+      "context": "Visa type description",
+      "en": "Transfer of an employee who has worked for at least one year at a foreign group company.",
+      "ja": "海外のグループ企業で1年以上勤務した従業員の転勤向け。",
+      "zh": "适用于在海外关联公司工作一年以上的员工调派。"
+    },
+    {
+      "id": "svc_o1_title",
+      "source_file": "index.html",
+      "context": "Visa type heading",
+      "en": "O1 VISAS",
+      "ja": "O1ビザ",
+      "zh": "O1签证"
+    },
+    {
+      "id": "svc_o1_desc",
+      "source_file": "index.html",
+      "context": "Visa type description",
+      "en": "Possession of extraordinary abilities in the sciences, arts, education, business, or athletics.",
+      "ja": "科学、芸術、教育、ビジネス、スポーツの分野で卓越した能力を有する方向け。",
+      "zh": "适用于在科学、艺术、教育、商业或体育领域具有杰出才能的人士。"
+    },
+    {
+      "id": "svc_eb_gc_title",
+      "source_file": "index.html",
+      "context": "Visa type heading",
+      "en": "EMPLOYMENT-BASED GREEN CARD",
+      "ja": "就労グリーンカード",
+      "zh": "职业移民绿卡"
+    },
+    {
+      "id": "svc_eb_gc_desc",
+      "source_file": "index.html",
+      "context": "Visa type description",
+      "en": "Applications through company sponsorship or self-sponsorship.",
+      "ja": "企業スポンサーまたは自己申請（セルフスポンサー）による申請。",
+      "zh": "通过雇主担保或自我担保进行申请。"
+    },
+    {
+      "id": "svc_fb_gc_title",
+      "source_file": "index.html",
+      "context": "Visa type heading",
+      "en": "FAMILY-BASED GREEN CARD",
+      "ja": "家族ベースのグリーンカード（親族グリーンカード）",
+      "zh": "亲属移民绿卡"
+    },
+    {
+      "id": "svc_fb_gc_desc",
+      "source_file": "index.html",
+      "context": "Visa type description",
+      "en": "Having a U.S. citizen or green card holder spouse, parent, child, or sibling.",
+      "ja": "米国市民またはグリーンカード保持者の配偶者、親、子、または兄弟姉妹がいる方向け。",
+      "zh": "适用于拥有美国公民或绿卡持有人配偶、父母、子女或兄弟姐妹的人士。"
+    },
+    {
+      "id": "svc_citizenship_title",
+      "source_file": "index.html",
+      "context": "Visa type heading",
+      "en": "CITIZENSHIP",
+      "ja": "市民権",
+      "zh": "公民身份"
+    },
+    {
+      "id": "svc_citizenship_desc",
+      "source_file": "index.html",
+      "context": "Visa type description",
+      "en": "The last stop on the immigration journey.",
+      "ja": "移民の旅の最後のステップ。",
+      "zh": "移民之路的最后一站。"
+    },
+    {
+      "id": "about_firm_title",
+      "source_file": "about.html",
+      "context": "Section heading",
+      "en": "API Law Office, and its name",
+      "ja": "API法律事務所、その名前の由来",
+      "zh": "API律师事务所及其命名由来"
+    },
+    {
+      "id": "about_firm_p1",
+      "source_file": "about.html",
+      "context": "About the firm paragraph 1",
+      "en": "Founded in San Francisco, API Law Office specializes in U.S. immigration law and serves companies and entrepreneurs to acquire appropriate visa and/or green card in order to establish their businesses in the U.S. API Law Office also serves individuals to acquire family-based green card as well as U.S. citizenship.",
+      "ja": "サンフランシスコに設立されたAPI法律事務所は、米国移民法を専門としています。企業や起業家の皆様が米国でビジネスを展開するために必要なビザやグリーンカードの取得をサポートいたします。また、家族ベースのグリーンカードや米国市民権の取得についても個人のお客様をサポートしております。",
+      "zh": "API律师事务所成立于旧金山，专注于美国移民法领域。我们为企业和创业者提供签证及绿卡申请服务，帮助他们在美国顺利开展业务。同时，我们也为个人客户提供亲属移民绿卡及美国公民身份的申请服务。"
+    },
+    {
+      "id": "about_firm_p2",
+      "source_file": "about.html",
+      "context": "About the firm paragraph 2 - meaning of API name",
+      "en": "The firm name \"API\" represents the founder's two passions. First, API is an abbreviation of \"All Peoples' Immigration.\" We hope to serve everyone across countries and cultures who strives for their career and life in the U.S. Second, API is also an abbreviation of the tech term \"Application Programming Interface\" which is a tool/function that enables programmers to create their own applications much more efficiently and easily. We hope to become the API of the complex U.S. immigration system for our clients, so that they can acquire their visa/green card more efficiently and easily.",
+      "ja": "事務所名の「API」は、創設者の二つの想いを表しています。一つ目は「All Peoples' Immigration（すべての人々の移民）」の略称です。国籍や文化を問わず、米国でキャリアや生活を築こうと努力するすべての方々をサポートしたいという想いが込められています。二つ目は、テクノロジー用語の「Application Programming Interface（アプリケーション・プログラミング・インターフェース）」の略称でもあります。APIとは、プログラマーがより効率的かつ簡単にアプリケーションを開発できるようにするツールです。複雑な米国移民制度におけるAPIとなり、お客様がより効率的かつ簡単にビザやグリーンカードを取得できるようサポートしたいと考えています。",
+      "zh": "事务所名称“API”代表着创始人的两大理念。首先，API是“All Peoples' Immigration（所有人的移民）”的缩写。我们希望为来自不同国家和文化背景、在美国追求事业和生活的每一位人士提供服务。其次，API也是技术术语“Application Programming Interface（应用程序编程接口）”的缩写，它是帮助程序员更高效、更便捷地开发应用程序的工具。我们希望成为客户在复杂的美国移民体系中的API，帮助他们更高效、更便捷地获得签证和绿卡。"
+    },
+    {
+      "id": "about_values_title",
+      "source_file": "about.html",
+      "context": "Section heading",
+      "en": "Our Values",
+      "ja": "私たちの理念",
+      "zh": "我们的价值观"
+    },
+    {
+      "id": "about_values_efficiency_label",
+      "source_file": "about.html",
+      "context": "Value name label",
+      "en": "Efficiency: ",
+      "ja": "効率性：",
+      "zh": "高效："
+    },
+    {
+      "id": "about_values_efficiency",
+      "source_file": "about.html",
+      "context": "Value description",
+      "en": "We value our clients' time and would rather have them spend more time on their business or family than to have them worry about the complex immigration process. Therefore, we strive to make the process as efficient and easy as possible for our clients",
+      "ja": "私たちはお客様の時間を大切にしています。複雑な移民手続きに悩む時間を減らし、ビジネスやご家族との時間をより多く過ごしていただきたいと考えています。そのため、お客様にとって可能な限り効率的で簡単なプロセスを実現するよう努めています。",
+      "zh": "我们珍视客户的时间，希望他们能将更多精力投入到事业和家庭中，而不是为复杂的移民流程而烦恼。因此，我们致力于为客户打造尽可能高效、便捷的申请流程。"
+    },
+    {
+      "id": "about_values_relationship_label",
+      "source_file": "about.html",
+      "context": "Value name label",
+      "en": "Relationship: ",
+      "ja": "関係性：",
+      "zh": "关系："
+    },
+    {
+      "id": "about_values_relationship",
+      "source_file": "about.html",
+      "context": "Value description",
+      "en": "We believe a truly successful case comes from an open and trusting relationship between the client and attorney. We face our clients with transparency, honesty, and care, with the hope to truly understand the client's goals and build an application strategy that will be the most beneficial to the client. We strongly encourage our clients to ask any questions and make any suggestions or criticisms so that we can build a strong relationship.",
+      "ja": "真に成功するケースは、お客様と弁護士の間の率直で信頼に満ちた関係から生まれると信じています。私たちは透明性、誠実さ、そして思いやりをもってお客様に向き合い、お客様の目標を真に理解し、最も有益な申請戦略を構築することを目指しています。より強い信頼関係を築くため、どんなご質問やご提案、ご意見もお気軽にお寄せください。",
+      "zh": "我们相信，真正成功的案件源于客户与律师之间坦诚互信的关系。我们以透明、诚实和关怀的态度面对每一位客户，力求真正理解客户的目标，制定最有利的申请策略。我们积极鼓励客户提出任何问题、建议或意见，以建立牢固的合作关系。"
+    },
+    {
+      "id": "about_values_education_label",
+      "source_file": "about.html",
+      "context": "Value name label",
+      "en": "Education: ",
+      "ja": "教育・啓発：",
+      "zh": "教育普及："
+    },
+    {
+      "id": "about_values_education",
+      "source_file": "about.html",
+      "context": "Value description",
+      "en": "We want to be a resource to everyone who struggles with the complex U.S. immigration system. We offer our first consultation for free with the hope that people can be better informed and make better decisions. We also offer seminars and meetup sessions so that more people can have the opportunity to learn about U.S. immigration system.",
+      "ja": "複雑な米国移民制度に困っているすべての方々のお力になりたいと考えています。より良い情報に基づいた判断ができるよう、初回相談は無料で承っております。また、より多くの方に米国移民制度について学んでいただけるよう、セミナーや交流会も開催しております。",
+      "zh": "我们希望成为所有在复杂的美国移民体系中遇到困难的人士的可靠资源。我们提供免费的首次咨询，希望帮助大家获得更充分的信息，做出更好的决策。我们还举办讲座和交流活动，让更多人有机会了解美国移民制度。"
+    },
+    {
+      "id": "about_founder_title",
+      "source_file": "about.html",
+      "context": "Section heading",
+      "en": "The Founder",
+      "ja": "創設者について",
+      "zh": "创始人介绍"
+    },
+    {
+      "id": "about_founder_p1",
+      "source_file": "about.html",
+      "context": "Founder bio paragraph 1",
+      "en": "Born in Shanghai, China, Yan emigrated to Japan when she was 8 years old. After graduating high school in Hiroshima, Japan, Yan came to the U.S. as an international student. Her own immigration experience coupled with her witnessing foreigners' struggle with immigration status in the U.S. drove her to become an immigration attorney. After graduating from University of California, Los Angeles (UCLA), Yan took advantage of the Optional Practical Training (OPT) system to gain practical experience at an immigration law firm as a legal assistant. After OPT, Yan entered Santa Clara University, School of Law where she worked on various immigration cases with the law school's affiliated immigration clinic as well as non profit organizations. She also represented a client on an asylum case before the United States Court of Appeals for the Ninth Circuit and successfully negotiated for prosecutorial discretion with the U.S. Immigration and Customs Enforcement.",
+      "ja": "中国上海に生まれ、8歳の時に日本へ移住。広島の高校を卒業後、留学生として渡米しました。自身の移民経験と、米国で在留資格に苦しむ外国人の姿を目の当たりにしたことが、移民弁護士を志すきっかけとなりました。カリフォルニア大学ロサンゼルス校（UCLA）卒業後、OPT（Optional Practical Training）制度を活用し、移民法律事務所でリーガルアシスタントとして実務経験を積みました。その後、サンタクララ大学ロースクールに進学し、ロースクール付属の移民クリニックや非営利団体と連携して様々な移民案件に携わりました。また、第9巡回区連邦控訴裁判所での亡命案件でクライアントの代理を務め、米国移民・関税執行局（ICE）との起訴裁量に関する交渉を成功させました。",
+      "zh": "Yan出生于中国上海，8岁时移居日本。在日本广岛完成高中学业后，作为国际学生来到美国。她自身的移民经历，加上亲眼目睹外国人在美国面临的身份困境，促使她立志成为一名移民律师。从加州大学洛杉矶分校（UCLA）毕业后，Yan利用OPT（选择性实习训练）机会在移民律师事务所担任法律助理，积累了宝贵的实践经验。OPT结束后，Yan进入圣克拉拉大学法学院深造，在法学院附属移民诊所及多家非营利组织参与了各类移民案件的处理。她还曾在美国联邦第九巡回上诉法院代理庇护案件，并成功与美国移民和海关执法局（ICE）达成起诉裁量协议。"
+    },
+    {
+      "id": "about_founder_p2",
+      "source_file": "about.html",
+      "context": "Founder bio paragraph 2",
+      "en": "After graduating from law school and acquiring her attorney license in 2013, Yan began her career as an immigration attorney with a law firm exclusively specializes in U.S. immigration law. As the managing attorney at the law firm's Silicon Valley branch office, Yan had the opportunity to work with a number of companies and entrepreneurs who were starting their new businesses in the U.S. Getting visas for new companies can be very challenging, but Yan found the joy and passion in serving these clients who strive for success with their own passion and mission. In January 2018, Yan founded API Law Office with her passion in providing immigration services with high quality, high efficiency, and high value.",
+      "ja": "2013年にロースクールを卒業し弁護士資格を取得した後、米国移民法を専門とする法律事務所で移民弁護士としてのキャリアをスタートしました。シリコンバレー支社のマネージング・アトーニーとして、米国で新たにビジネスを立ち上げる多くの企業や起業家の方々と仕事をする機会に恵まれました。新規企業のビザ取得は非常に難しい場合がありますが、自らの情熱と使命感をもって成功を目指すクライアントのサポートにやりがいと情熱を見出しました。2018年1月、高品質・高効率・高価値の移民法務サービスを提供するという想いのもと、API法律事務所を設立しました。",
+      "zh": "2013年从法学院毕业并取得律师执照后，Yan在一家专注于美国移民法的律师事务所开启了移民律师的职业生涯。作为该事务所硅谷分所的管理律师，Yan有机会服务了众多在美国创办新企业的公司和创业者。为新公司办理签证往往充满挑战，但Yan从中找到了为这些怀揣热情和使命、努力追求成功的客户提供服务的快乐与动力。2018年1月，Yan怀着提供高质量、高效率、高价值移民服务的理念，创立了API律师事务所。"
+    },
+    {
+      "id": "about_founder_name",
+      "source_file": "about.html",
+      "context": "Founder name",
+      "en": "Yan Li, Esq",
+      "ja": "李彦（リ・イエン）弁護士",
+      "zh": "李彦律师"
+    },
+    {
+      "id": "about_founder_license_label",
+      "source_file": "about.html",
+      "context": "Profile label",
+      "en": "License:",
+      "ja": "弁護士資格：",
+      "zh": "执业资格："
+    },
+    {
+      "id": "about_founder_license",
+      "source_file": "about.html",
+      "context": "Profile value",
+      "en": "California",
+      "ja": "カリフォルニア州",
+      "zh": "加利福尼亚州"
+    },
+    {
+      "id": "about_founder_languages_label",
+      "source_file": "about.html",
+      "context": "Profile label",
+      "en": "Languages:",
+      "ja": "対応言語：",
+      "zh": "语言能力："
+    },
+    {
+      "id": "about_founder_languages",
+      "source_file": "about.html",
+      "context": "Profile value",
+      "en": "Japanese, Chinese, English",
+      "ja": "日本語、中国語、英語",
+      "zh": "日语、中文、英语"
+    },
+    {
+      "id": "contact_title_back",
+      "source_file": "contact.html",
+      "context": "Page title background",
+      "en": "Contact Us",
+      "ja": "お問い合わせ",
+      "zh": "联系我们"
+    },
+    {
+      "id": "contact_title_front",
+      "source_file": "contact.html",
+      "context": "Page subtitle",
+      "en": "- Get in touch -",
+      "ja": "- ご連絡ください -",
+      "zh": "- 与我们取得联系 -"
+    },
+    {
+      "id": "contact_form_title",
+      "source_file": "contact.html",
+      "context": "Form section heading",
+      "en": "Contact Us:",
+      "ja": "お問い合わせ：",
+      "zh": "联系我们："
+    },
+    {
+      "id": "contact_form_name",
+      "source_file": "contact.html",
+      "context": "Form placeholder",
+      "en": "Name",
+      "ja": "お名前",
+      "zh": "姓名"
+    },
+    {
+      "id": "contact_form_mail",
+      "source_file": "contact.html",
+      "context": "Form placeholder",
+      "en": "Mail",
+      "ja": "メールアドレス",
+      "zh": "电子邮箱"
+    },
+    {
+      "id": "contact_form_message",
+      "source_file": "contact.html",
+      "context": "Form placeholder",
+      "en": "Your Message",
+      "ja": "メッセージ",
+      "zh": "您的留言"
+    },
+    {
+      "id": "services_understand_title",
+      "source_file": "services.html",
+      "context": "Section heading",
+      "en": "Understand Your Options",
+      "ja": "選択肢を知る",
+      "zh": "了解您的选择"
+    },
+    {
+      "id": "services_understand_intro",
+      "source_file": "services.html",
+      "context": "Services intro paragraph",
+      "en": "There are more than 20 different visa categories as well as green card categories. Each category has its own requirements, benefits and restrictions. We will help you find the one that is most suitable to your situation, and guide you through the application process.",
+      "ja": "米国には20種類以上のビザカテゴリーおよびグリーンカードカテゴリーがあります。各カテゴリーにはそれぞれ固有の要件、メリット、制限があります。お客様の状況に最も適したカテゴリーを見つけ、申請プロセス全体をガイドいたします。",
+      "zh": "美国有20多种不同的签证类别和绿卡类别，每个类别都有各自的要求、优势和限制。我们将帮助您找到最适合您情况的类别，并在整个申请过程中为您提供指导。"
+    },
+    {
+      "id": "services_include_label",
+      "source_file": "services.html",
+      "context": "List intro",
+      "en": "Our services include the followings:",
+      "ja": "当事務所のサービス内容：",
+      "zh": "我们的服务包括："
+    },
+    {
+      "id": "services_list_1",
+      "source_file": "services.html",
+      "context": "Service list item",
+      "en": "Providing consultation on your options and building application strategies.",
+      "ja": "ビザの選択肢に関するご相談と申請戦略の構築",
+      "zh": "提供签证选择咨询，制定申请策略。"
+    },
+    {
+      "id": "services_list_2",
+      "source_file": "services.html",
+      "context": "Service list item",
+      "en": "Gathering and drafting necessary application forms and supporting documents.",
+      "ja": "必要な申請書類およびサポート書類の収集・作成",
+      "zh": "收集和起草必要的申请表格及支持文件。"
+    },
+    {
+      "id": "services_list_3",
+      "source_file": "services.html",
+      "context": "Service list item",
+      "en": "Submitting your application to the government and be the point of contact for your case.",
+      "ja": "政府機関への申請書提出およびケースの窓口対応",
+      "zh": "向政府提交申请，并作为您案件的联络窗口。"
+    },
+    {
+      "id": "services_list_4",
+      "source_file": "services.html",
+      "context": "Service list item",
+      "en": "Keeping track of your case progress and communicating with the government to facilitate the adjudication of your case.",
+      "ja": "ケースの進捗管理および審査促進のための政府機関との連絡",
+      "zh": "跟踪案件进展，与政府部门沟通以推进案件审理。"
+    },
+    {
+      "id": "services_list_5",
+      "source_file": "services.html",
+      "context": "Service list item",
+      "en": "Providing consultation before your interview with the government, if an interview is required.",
+      "ja": "面接が必要な場合の事前コンサルテーション",
+      "zh": "如需面试，提供面试前的咨询辅导。"
+    },
+    {
+      "id": "services_list_6",
+      "source_file": "services.html",
+      "context": "Service list item",
+      "en": "Answering any questions or concerns you may have throughout the application process.",
+      "ja": "申請プロセス全体を通じたご質問やご不安への対応",
+      "zh": "解答您在整个申请过程中的任何疑问和顾虑。"
+    },
+    {
+      "id": "about_education_extra",
+      "source_file": "about.html",
+      "context": "Duplicate education text to be removed - kept for translation coverage",
+      "en": "We offer our first consultation for free with the hope that people can be better informed and make better decisions. We also offer seminars and meetup sessions so that more people can have the opportunity to learn about U.S. immigration system.",
+      "ja": "より多くの方が正確な情報を得て、より良い判断ができるよう、初回相談は無料で提供しています。また、セミナーや交流会を開催し、より多くの方がアメリカの移民制度について学ぶ機会を提供しています。",
+      "zh": "我们提供免费初次咨询，希望人们能够获得更充分的信息，做出更好的决定。我们还举办研讨会和交流活动，让更多人有机会了解美国移民制度。"
+    }
+  ]
+}
